@@ -1,0 +1,1 @@
+Контакт: yasinovskyi@ucu.edu.ua
