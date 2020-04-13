@@ -1,1 +1,1 @@
-CORBOT    2020    Контакт: yasinovskyi@ucu.edu.ua
+Контакти: yasinovskyi@ucu.edu.ua
