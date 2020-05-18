@@ -3,11 +3,6 @@
 Для виконання нашого дослідження нам знадобилися кілька ресурсів.
 З усіма, ви можете познайомитись перейшовши за [https://github.com/kenticent9/corbot_ua/tree/master/data посиланням]
 
-=== population.csv ===
-Перш за все, це [https://github.com/kenticent9/corbot_ua/blob/master/data/population.csv population.csv]
-
-Ми використовуємо саме останнє значення за 2018 рік.
-
 === COVID-19 API ===
 
 API з якого ми беремо всю основну інформацію про Covid-19.
