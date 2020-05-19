@@ -1,7 +1,7 @@
 == Дані, накопичені для подальшої обробки ==
 
 Для виконання нашого дослідження нам знадобилися кілька ресурсів.
-З усіма, ви можете познайомитись перейшовши за [https://github.com/kenticent9/corbot_ua/tree/master/data посиланням]
+З усіма, ви можете познайомитись перейшовши за [https://github.com/kenticent9/corbot_ua/tree/master/corbot_cormap/data посиланням]
 
 === COVID-19 API ===
 
