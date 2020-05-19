@@ -26,13 +26,13 @@ https://api.covid19api.com/dayone/country/{назва_країни}
 
 Надаю посилання на доступ до коду реалізованих програм:
 
-Посилання на код програми для проведення дослідження.
+[https://github.com/kenticent9/corbot_ua/blob/master/epidemlab/main.py Посилання] на код основної програми для проведення дослідження.
 
 Клас для структури даних у Country ADT ми не створювали, адже ми використовували DataFrame із пакунку pandas.
 При реалізації нашої програми симуляції EpidemLab ми створили власну структуру для збереження вмісту клітинок
 Вся інформація про ці структури даних, знаходиться у результатах [https://github.com/kenticent9/corbot_ua/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D1%94-%D0%B7%D0%B0%D0%B2%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F-%E2%84%963 ДЗ№3]
 
-[https://github.com/kenticent9/corbot_ua/blob/master/telegram_bot_ext.py Посилання] на код телеграм бота.
+[https://github.com/kenticent9/corbot_ua/blob/master/corbot_cormap/telegram_bot_ext.py Посилання] на код телеграм бота та на самого бота, [https://t.me/corbot_bot посилання]
 
 Про реалізоване дослідження та його опис ви можете дізнатися прочитавши README.MD на головній сторінці репозиторію. Ось [https://github.com/kenticent9/corbot_ua посилання].
 
