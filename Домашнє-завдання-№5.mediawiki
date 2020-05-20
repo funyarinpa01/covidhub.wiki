@@ -18,9 +18,11 @@
 
 Рис 3 - qua-infected
 
-== Відеопрезентація ==
+== Інше ==
 
-https://www.youtube.com/watch?v=OCCLNs5glxI&feature=youtu.be
+HTML документаці: в папці EpidemLab репозиторію
+Дистрибутив: на сайті
+Відео: https://www.youtube.com/watch?v=OCCLNs5glxI&feature=youtu.be
 
 == Висновки ==
 
